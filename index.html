@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الشريط العلوي -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <!-- صورة الشعار الصغيرة مكان الأزرار + زر فتح القائمة الجانبية -->
+            <div class="nav-actions">
+                <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="logo">
+                <img src="images/about-mercedes.PNG" alt="شعار الموقع" class="nav-logo-img">
+                <!-- <span class="star-icon">✪</span> -->
+                <span class="star-icon">Mercedes Benz</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- خلفية معتمة عند فتح القائمة الجانبية -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- القائمة الجانبية -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-brand">
+                <img src="images/about-mercedes.PNG" alt="شعار الموقع" class="nav-logo-img">
+                <!-- <span class="star-icon" style="font-size: 1.5rem;">✪</span> -->
+                <span>Mercedes Benz</span>
+            </div>
+            <button class="sidebar-close" id="sidebarClose" aria-label="إغلاق القائمة">&times;</button>
+        </div>
+
+        <nav>
+            <ul class="sidebar-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عن الشركة</a></li>
+                <li><a href="#use">عن صاحب الشركة</a></li>
+                <li><a href="#models">ابرز الطرازات</a></li>
+                <li><a href="#tech">التقنيات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+        <b> برمجة وتطوير المهندس ابراهيم التويتي © 2026</b>
+        </div>
+    </aside>
+
+    <!-- الواجهة الرئيسية -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up">Mercedes-Benz</h1>
+            <p class="fade-in-up delay-1">هندسة ألمانية فائقة تجمع بين قمة الفخامة، الأداء الرياضي، والابتكار المستقبلي.</p>
+            <a href="#models" class="btn-primary fade-in-up delay-2">استكشف الأسطول</a>
+            <!-- <img src="images/hero-mercedes.jpg" alt=""> -->
+        </div>
+    </section>
+
+    <!-- قسم عن الشركة -->
+    <section id="about" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2 class="section-title">إرث من الابتكار منذ عام 1926</h2>
+                <p>منذ اختراع أول سيارة تعمل بالبنزين على يد كارل بنز، تواصل مرسيدس-بنز ريادة عالم السيارات. نحن لا نصنع مجرد مركبات، بل نصمم تجربة قيادة استثنائية تمنحك الأمان المطلق والرفاهية التي تستحقها.</p>
+                <div class="stats">
+                    <div class="stat-box">
+                        <h3>+100</h3>
+                        <span><b>عام من الريادة</b></span>
+                    </div>
+                    <div class="stat-box">
+                        <h3>EQ</h3>
+                        <span><b>مستقبل القيادة الكهربائية</b></span>
+                    </div>
+                    <div class="stat-box">
+                        <h3>AMG</h3>
+                        <span><b>أداء رياضي خارق</b></span>
+                    </div>
+
+                    <div class="stat-box">
+                        <h3>موقع الشركة</h3>
+                        <span><b>تقع الشركة في المانيا في محافظة شتوتغارت</b></span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="images/mer.jpg" alt="تاريخ وفخامة مرسيدس" class="img-responsive">
+            </div>
+        </div>
+    </section>
+
+<!--2-->
+    <section id="use" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2 class="section-title">صاحب شركه مرسيدس كارل بنز </h2>
+                <h2 class="section-title">غوتليب دايملر فيلهلم مايباخ</h2>
+                <p>تعتبر سيارة مرسيدس بنز التي حصلت على براءة اختراع هي اول سيارة في العالم قام كارل بنز بتصميمها عام 1885 وتقدم بطلب براءه اختراع في 29 يناير 1886 تحت اسم مركبة يتم تشغيلها بمحرك غازي</p>
+                <div class="stats">
+                    <div class="stat-box">
+                        <h3>الجنسية</h3>
+                        <span><b>الماني</b></span>
+                    </div>
+                    <div class="stat-box">
+                        <h3> مكان الميلاد مولبورغ قرب كارلسروه بادن المانيا</h3>
+                        <span><b>25 نوفمبر 1844</b></span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="images/img.jpg" alt="تاريخ وفخامة مرسيدس" class="img-responsive">
+            </div>
+        </div>
+    </section>
+    <!-- قسم الطرازات  -->
+    <section id="models" class="models section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title text-center">أيقونات الفخامة والأداء</h2>
+            <p class="section-subtitle text-center">اختر الفئة التي تعبر عن شخصيتك وطموحك</p>
+            
+            <div class="models-grid">
+                <!-- بطاقة السيارة الأولى -->
+                <div class="model-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/s-class.jpg" alt="مرسيدس S-Class">
+                        <span class="badge">الفخامة المطلقة</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>S-Class</h3>
+                        <p>قمة الرفاهية والتكنولوجيا الذكية في عالم سيارات السيدان الفاخرة.</p>
+                        <a href="#contact" class="btn-outline">اكتشف المزيد</a>
+                    </div>
+                </div>
+
+                <!-- بطاقة السيارة الثانية -->
+                <div class="model-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/g-class.jpg" alt="مرسيدس G-Class">
+                        <span class="badge">أسطورة الطرق الوعرة</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Mercedes Maybach</h3>
+                        <p>تصميم أيقوني لا يتأثر بالزمن مع قدرات جبارة لتحدي أصعب التضاريس.</p>
+                        <a href="#contact" class="btn-outline">اكتشف المزيد</a>
+                    </div>
+                </div>
+
+                <!-- بطاقة السيارة الثالثة -->
+                <div class="model-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/amg-gt.jpg" alt="مرسيدس AMG GT">
+                        <span class="badge">أداء الحلبات</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Mercedes-AMG GT</h3>
+                        <p>محركات مصنوعة يدوياً تمنحك تسارعاً مذهلاً وتجربة قيادة رياضية خالصة.</p>
+                        <a href="#contact" class="btn-outline">اكتشف المزيد</a>
+                    </div>
+                </div>
+                <!-- بطاقة السيارة الرابعه -->
+                <div class="model-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/gclass.jpg" alt="مرسيدس G-Class">
+                        <span class="badge">أسطورة الطرق الوعرة</span>
+                    </div>
+
+                    <div class="card-body">
+                        <h3>G-Class</h3>
+                        <p>تصميم أيقوني لا يتأثر بالزمن مع قدرات جبارة لتحدي أصعب التضاريس.</p>
+                        <a href="#contact" class="btn-outline">اكتشف المزيد</a>
+                    </div>
+                </div>
+                <!-- بطاقة السيارة الخامسه -->  
+                <div class="model-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/c2.jpg" alt="مرسيدس G-Class">
+                        <span class="badge">طائرة برية</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Mercedes Rabbit </h3>
+                        <p>تصميم أيقوني لا يتأثر بالزمن مع قدرات جبارة لتحدي أصعب التضاريس.</p>
+                        <a href="#contact" class="btn-outline">اكتشف المزيد</a>
+                    </div>
+                    </div>
+                    <!-- بطاقة السيارة السادسة -->
+                <div class="model-card">
+                    <div class="card-img-wrapper">
+                        <img src="images/IMG-20241130-WA0013.jpg" alt="مرسيدس G-Class">
+                        <span class="badge">طائرة برية</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Mercedes Benz </h3>
+                        <p>تصميم أيقوني لا يتأثر بالزمن مع قدرات جبارة لتحدي أصعب التضاريس.</p>
+                        <a href="#contact" class="btn-outline">اكتشف المزيد</a>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التقنيات -->
+    <section id="tech" class="tech section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">تقنيات سبقت عصرها</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                <h3>نظام MBUX الذكي</h3>
+                <p>مساعد صوتي يعمل بالذكاء الاصطناعي يتعلم عاداتك ويتفاعل معك بمجرد قول "مرحباً مرسيدس".</p>
+                </div>
+                <div class="tech-card">
+                    <h3>تقنية EQ الكهربائية</h3>
+                    <p>مدى قيادة طويل وشحن فائق السرعة مع انعدام تام للانبعاثات دون التنازل عن القوة.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>نظام الأمان PRE-SAFE</h3>
+                    <p>أنظمة استشعار متطورة تتنبأ بالمخاطر قبل وقوعها وتجهز السيارة لحماية الركاب.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل والحجز   -->
+    <section id="contact" class="contact section-padding bg-darker">
+        <div class="container contact-wrapper">
+            <div class="contact-info">
+                <h2 class="section-title">احجز تجربة قيادة</h2>
+                <p><b>اختبر شعور الجلوس خلف مقود مرسيدس بنفسك</b></p>
+                <p><b>املأ البيانات وسيتواصل معك مستشار المبيعات .</b></p>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <input type="tel" placeholder="رقم الهاتف" required>
+                <select required>
+                    <option value="" disabled selected>اختر الطراز المفضل</option>
+                    <option value="s-class">S-Class</option>
+                    <option value="g-class">G-Class</option>
+                    <option value="amg">AMG GT</option>
+                    <option value="eqs">EQS الكهربائية</option>
+                </select>
+                <button type="submit" class="btn-primary">إرسال الطلب</button>
+            </form>
+        </div>
+    </section>   
+    <!-- التذييل -->
+    <footer>
+        <div id="contact" class="container footer-content">
+            <p>' © 2026 Programming and development by Engineer : Ibrahim Al-Towaiti '</p>
+        </div>
+    <div class="social-links">
+    <a href="https://wa.me/776958037" target="_blank" aria-label="واتساب" class="social-icon whatsapp">whatsapp</a>
+    <a href="https://www.facebook.com/iix.xii.7?mibextid=ZbWKwL" target="_blank" aria-label="فيسبوك" class="social-icon facebook">facebook</a>
+    <a href="https://www.instagram.com/iix.xii.7?hvrq=eXZubGU1bGxkMzNz" target="_blank" aria-label="انستقرام" class="social-icon instagram">instagram</a>
+    </div> 
+    </footer>
+    <script src="javasc.js"></script>
+</body>
+</html>
